@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.koinitown",
+      "sha256_cert_fingerprints": [
+        "CA:02:67:9B:22:D3:5C:74:29:D4:8A:5F:41:9F:80:76:B1:3D:CA:1C:16:2E:BB:EB:F7:1A:39:89:FA:1E:25:36",
+        "D1:5F:93:FB:45:4C:A9:1B:1F:6E:10:CE:C8:A4:89:C9:0B:E1:41:08:F9:90:79:93:50:E7:25:6A:31:15:B8:F2",
+        "23:B9:B1:A9:E2:A2:BA:F3:F1:18:75:17:A3:38:22:62:76:55:3F:24:8D:76:E9:05:53:1E:B3:A2:F9:FB:F0:CE"
+      ]
+    }
+  }
+]

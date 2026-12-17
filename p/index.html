@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Koinitown</title><meta property="og:title" content="Koinitown"><meta name="robots" content="noindex">
+<style>body{margin:0;font-family:system-ui,sans-serif;background:#F4F0FF;color:#1C1B1F;display:flex;min-height:100vh;align-items:center;justify-content:center}
+main{max-width:420px;padding:24px;text-align:center}.coin{width:96px;height:96px;border-radius:50%;background:#F2B233;border:6px solid #A4761D;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font:900 52px system-ui;color:#7A5514}
+h1{font-size:26px;margin:0 0 8px}p{color:#4A4458;font-size:17px}a.btn{display:block;margin:14px 0;padding:16px;border-radius:24px;font-weight:700;font-size:18px;text-decoration:none}
+.main{background:#6A45D9;color:#fff}.alt{border:2px solid #6A45D9;color:#6A45D9}</style></head>
+<body><main><div class="coin">K</div><h1 id="h"></h1><p id="t"></p>
+<a class="btn main" id="open" href="#"></a><a class="btn alt" id="install" href="https://play.google.com/store/apps/details?id=app.koinitown"></a></main>
+<script>
+// Данные платежа — после «#»: браузер не отправляет их на сайт, страница никуда их не передаёт.
+var KIND="p", d=location.hash.slice(1);
+var ru=/^(ru|uk|be|kk)/i.test(navigator.language||"");
+var T=ru?{h:KIND=="p"?"Оплата в Koinitown":"Чек Koinitown",t:"Откройте эту ссылку в приложении Koinitown.",o:"Открыть в Koinitown",i:"Установить из Google Play"}
+:{h:KIND=="p"?"Koinitown payment":"Koinitown receipt",t:"Open this link in the Koinitown app.",o:"Open in Koinitown",i:"Get it on Google Play"};
+document.getElementById("h").textContent=T.h;document.getElementById("t").textContent=T.t;
+document.getElementById("open").textContent=T.o;document.getElementById("install").textContent=T.i;
+var app="koinitown://"+KIND+"?d="+encodeURIComponent(d);
+var intent="intent://"+KIND+"?d="+encodeURIComponent(d)+"#Intent;scheme=koinitown;package=app.koinitown;S.browser_fallback_url="+encodeURIComponent("https://play.google.com/store/apps/details?id=app.koinitown")+";end";
+var link=/android/i.test(navigator.userAgent)?intent:app;
+document.getElementById("open").href=link;
+if(d) location.replace(link);
+</script></body></html>
