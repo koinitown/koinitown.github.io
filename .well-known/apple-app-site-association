@@ -1,0 +1,15 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["X77J23GBK8.app.koinitown"],
+        "components": [
+          { "/": "/p", "comment": "счёт на оплату" },
+          { "/": "/p/*" },
+          { "/": "/r", "comment": "чек" },
+          { "/": "/r/*" }
+        ]
+      }
+    ]
+  }
+}
