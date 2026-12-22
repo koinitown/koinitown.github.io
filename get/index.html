@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Koinitown — скачать / download</title>
+<meta name="description" content="Koinitown: игра в магазин дома с игровыми монетами Koini. Play shop at home with pretend Koini coins.">
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;text-align:center;margin:0;padding:12vh 20px;background:#fff8ee;color:#2b2b2b}
+h1{font-size:32px;margin:0 0 8px}p{font-size:18px;margin:0 0 28px;color:#555}
+a.b{display:block;max-width:300px;margin:12px auto;padding:14px 18px;border-radius:14px;background:#2b2b2b;color:#fff;text-decoration:none;font-size:18px;font-weight:600}
+small{display:block;margin-top:36px;color:#888}small a{color:#888}
+</style>
+</head>
+<body>
+<h1>Koinitown</h1>
+<p>Игра в магазин с игровыми монетами Koini<br>Play shop at home with pretend Koini coins</p>
+<a class="b" id="gp" href="https://play.google.com/store/apps/details?id=app.koinitown">Google Play</a>
+<a class="b" id="as" href="https://apps.apple.com/app/id6849183118">App Store</a>
+<p style="font-size:15px;margin-top:28px">Поддержка / Support: <a href="mailto:myrunes.app@gmail.com">myrunes.app@gmail.com</a></p>
+<small><a href="/privacy/">Политика конфиденциальности / Privacy Policy</a></small>
+<script>
+// Ссылка «Поделиться» из приложения: телефон сразу попадает в свой магазин.
+var ua = navigator.userAgent || '';
+if (/android/i.test(ua)) location.replace(document.getElementById('gp').href);
+else if (/iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1)) location.replace(document.getElementById('as').href);
+</script>
+</body>
+</html>
